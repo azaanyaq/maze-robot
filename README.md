@@ -2,7 +2,7 @@
 
 
 
-# Project Brief"
+# Project Brief
 
 An autonomous buggy that reads coloured cards with the Colour Click, does what each card says, and returns to where it started when it finds the white card. It is written in C for the PIC18F67K40.
 
