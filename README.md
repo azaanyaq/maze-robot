@@ -1,8 +1,8 @@
-# Course project - Mine navigation search and rescue
+# Autonomous Navigation Robot
 
 
 
-# Group 14 - "The C(eos)"
+# Project Brief"
 
 An autonomous buggy that reads coloured cards with the Colour Click, does what each card says, and returns to where it started when it finds the white card. It is written in C for the PIC18F67K40.
 
@@ -256,14 +256,3 @@ The marker is cleared before saving and written **last**. If the power cuts out 
 - The calibration depends on the room's lighting, so recalibrate colours at each new venue. Additionally the range of each colour is small, if the card is shaded significantly, the buggy will struggle to detect it. Solution is to recalibrate in lighting conditions.
 
 ---
-
-## Grades for labs
-
-### Nicholas Tsen
-
-> <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/d5561421-0772-4088-9ab1-92d029abbb23" />
-
-
-### Azaan Yaqub
-
-> Was not on my person today, will email to Paul Hooper today
